@@ -25,10 +25,10 @@
   --border-hairline: rgba(25, 25, 23, 0.11);
   --border-strong: rgba(25, 25, 23, 0.22);
 
-  --accent-primary: #2f5d46;
-  --accent-primary-soft: rgba(47, 93, 70, 0.11);
-  --accent-secondary: #5c4d3c;
-  --accent-secondary-soft: rgba(92, 77, 60, 0.1);
+  --accent-primary: #7a1f2b;
+  --accent-primary-soft: rgba(122, 31, 43, 0.11);
+  --accent-secondary: #4a3728;
+  --accent-secondary-soft: rgba(74, 55, 40, 0.1);
   --accent-gold: #9e6b2b;
   --accent-gold-soft: rgba(158, 107, 43, 0.11);
   --accent-ink: #2b4570;
@@ -54,10 +54,10 @@
   --border-hairline: rgba(237, 230, 216, 0.11);
   --border-strong: rgba(237, 230, 216, 0.24);
 
-  --accent-primary: #7ea88e;
-  --accent-primary-soft: rgba(126, 168, 142, 0.15);
-  --accent-secondary: #a6b89a;
-  --accent-secondary-soft: rgba(166, 184, 154, 0.13);
+  --accent-primary: #d46874;
+  --accent-primary-soft: rgba(212, 104, 116, 0.16);
+  --accent-secondary: #c9a46c;
+  --accent-secondary-soft: rgba(201, 164, 108, 0.13);
   --accent-gold: #cfa35a;
   --accent-gold-soft: rgba(207, 163, 90, 0.14);
   --accent-ink: #89a6d1;
