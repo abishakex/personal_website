@@ -2,8 +2,8 @@ import type { PostCategory } from '../lib/types';
 
 export const SITE_CONFIG = {
   name: 'Abishek Saravanakumar',
-  shortName: 'Abishek S.',
-  subtitle: 'Notes on software, leadership, books & film',
+  shortName: "Abi's Almanack",
+  subtitle: 'Because I have one too many opinions',
   eyebrow: 'San Francisco Bay Area · Engineering & Culture',
   headlineLead: 'Field notes on building software,',
   headlineEmphasis: 'leading teams, and paying attention.',
