@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
-import { Lock, Moon, Search, Sun, X } from 'lucide-react';
+import { Moon, Search, Sun, X } from 'lucide-react';
 import { CATEGORY_META, SITE_CONFIG } from '../content/site';
 import { formatDisplayDate, getPublishedPosts } from '../lib/posts';
 import { useTheme } from '../lib/theme';
@@ -132,16 +132,6 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             <a className="footer-link" href={SITE_CONFIG.links.email}>
               Email
             </a>
-            <Link
-              to="/admin"
-              className="footer-link"
-              title="Author Studio (Private)"
-              aria-label="Author Studio"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: 4, opacity: 0.72 }}
-            >
-              <Lock size={12} />
-              <span>Studio</span>
-            </Link>
           </div>
         </div>
       </footer>
