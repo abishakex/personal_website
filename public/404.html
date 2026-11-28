@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting…</title>
+    <script>
+      (function () {
+        var path = window.location.pathname;
+        var base = path.indexOf('/personal_website/') === 0 ? '/personal_website/' : '/';
+        var route = path.slice(base.length).replace(/^\/+/, '');
+        var target = base + (route ? '#/' + route : '') + window.location.search + window.location.hash;
+        window.location.replace(target);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

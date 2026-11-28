@@ -1,0 +1,69 @@
+:root {
+  /* Typography */
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout */
+  --max-width: 1120px;
+  --prose-width: 68ch;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Light Mode: Warm Archival Paper (Anthropic-inspired editorial craft) */
+  --bg-canvas: #faf9f5;
+  --bg-surface: #f2efe8;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #ebe6dc;
+  --bg-code: #f0ece3;
+
+  --ink-primary: #191917;
+  --ink-secondary: #545149;
+  --ink-muted: #847e73;
+
+  --border-hairline: rgba(25, 25, 23, 0.11);
+  --border-strong: rgba(25, 25, 23, 0.22);
+
+  --accent-primary: #c96442;
+  --accent-primary-soft: rgba(201, 100, 66, 0.11);
+  --accent-secondary: #2f5446;
+  --accent-secondary-soft: rgba(47, 84, 70, 0.1);
+  --accent-gold: #9e6b2b;
+  --accent-gold-soft: rgba(158, 107, 43, 0.11);
+  --accent-ink: #2b4570;
+  --accent-ink-soft: rgba(43, 69, 112, 0.1);
+
+  --shadow-card: 0 1px 2px rgba(25, 25, 23, 0.04), 0 8px 24px rgba(25, 25, 23, 0.04);
+  --shadow-modal: 0 24px 64px rgba(25, 25, 23, 0.18);
+  --grain-opacity: 0.025;
+}
+
+[data-theme='dark'] {
+  /* Dark Mode: Dark Academia Study (Midnight walnut, parchment & brass) */
+  --bg-canvas: #141210;
+  --bg-surface: #1b1815;
+  --bg-elevated: #221e1a;
+  --bg-subtle: #2b2621;
+  --bg-code: #1e1a16;
+
+  --ink-primary: #ede6d8;
+  --ink-secondary: #b0a697;
+  --ink-muted: #7a7165;
+
+  --border-hairline: rgba(237, 230, 216, 0.11);
+  --border-strong: rgba(237, 230, 216, 0.24);
+
+  --accent-primary: #d98a56;
+  --accent-primary-soft: rgba(217, 138, 86, 0.14);
+  --accent-secondary: #7ea38f;
+  --accent-secondary-soft: rgba(126, 163, 143, 0.13);
+  --accent-gold: #cfa35a;
+  --accent-gold-soft: rgba(207, 163, 90, 0.14);
+  --accent-ink: #89a6d1;
+  --accent-ink-soft: rgba(137, 166, 209, 0.14);
+
+  --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.35), 0 12px 30px rgba(0, 0, 0, 0.28);
+  --shadow-modal: 0 28px 70px rgba(0, 0, 0, 0.65);
+  --grain-opacity: 0.035;
+}

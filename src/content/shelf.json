@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "id": "book-ddia",
+      "kind": "book",
+      "title": "Designing Data-Intensive Applications",
+      "creator": "Martin Kleppmann",
+      "year": "2017",
+      "rating": 5,
+      "note": "The rare systems book whose mental models age cleanly. Still the gold standard for reasoning about state, replication, and failure modes.",
+      "loggedDate": "2026-10-14"
+    },
+    {
+      "id": "book-gatsby",
+      "kind": "book",
+      "title": "The Great Gatsby",
+      "creator": "F. Scott Fitzgerald",
+      "year": "1925",
+      "rating": 5,
+      "note": "A ruthless study in myth-making, status, and how people confuse aesthetics with substance.",
+      "linkedSlug": "gatsby-and-ambition",
+      "loggedDate": "2026-09-22"
+    },
+    {
+      "id": "movie-past-lives",
+      "kind": "movie",
+      "title": "Past Lives",
+      "creator": "Celine Song",
+      "year": "2023",
+      "rating": 5,
+      "note": "Restraint as emotional architecture. Almost every crucial beat happens in what characters decide not to say.",
+      "linkedSlug": "past-lives-and-restraint",
+      "loggedDate": "2026-11-08"
+    },
+    {
+      "id": "movie-arrival",
+      "kind": "movie",
+      "title": "Arrival",
+      "creator": "Denis Villeneuve",
+      "year": "2016",
+      "rating": 5,
+      "note": "First-contact sci-fi where the central problem is translation, patience, and how notation reshapes thought.",
+      "loggedDate": "2026-08-30"
+    }
+  ]
+}
