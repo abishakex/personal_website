@@ -123,14 +123,6 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             </a>
             <a
               className="footer-link"
-              href={SITE_CONFIG.links.github}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              GitHub
-            </a>
-            <a
-              className="footer-link"
               href={SITE_CONFIG.links.linkedin}
               target="_blank"
               rel="noopener noreferrer"

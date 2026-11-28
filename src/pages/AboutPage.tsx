@@ -42,14 +42,6 @@ export const AboutPage: React.FC = () => {
           >
             LinkedIn <ArrowUpRight size={14} />
           </a>
-          <a
-            href={SITE_CONFIG.links.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-secondary"
-          >
-            GitHub <ArrowUpRight size={14} />
-          </a>
           <a href={SITE_CONFIG.links.email} className="btn-secondary">
             Email
           </a>
