@@ -1,37 +1,79 @@
 import React from 'react';
 import type { PostCategory } from '../lib/types';
 
-export const BrandMark: React.FC<{ size?: number }> = ({ size = 30 }) => (
+export const BrandMark: React.FC<{ size?: number }> = ({ size = 32 }) => (
   <svg
     width={size}
     height={size}
-    viewBox="0 0 64 64"
+    viewBox="0 0 120 120"
     fill="none"
     aria-hidden="true"
   >
-    <rect
-      x="2"
-      y="2"
-      width="60"
-      height="60"
-      rx="14"
+    <circle
+      cx="60"
+      cy="60"
+      r="56"
       fill="var(--bg-surface)"
       stroke="var(--border-strong)"
+      strokeWidth="2.6"
+    />
+    <circle
+      cx="60"
+      cy="60"
+      r="51"
+      fill="none"
+      stroke="var(--ink-muted)"
+      strokeWidth="1"
+      strokeDasharray="2.5 4.5"
+      opacity="0.55"
+    />
+    {/* Upright serious spade with larger head */}
+    <path
+      d="M60 12C60 12 24 41 24 64C24 77.5 34.5 85.5 46.5 85.5C52.5 85.5 57.2 82.5 60 77.5C62.8 82.5 67.5 85.5 73.5 85.5C85.5 85.5 96 77.5 96 64C96 41 60 12 60 12Z"
+      fill="var(--ink-primary)"
+    />
+    {/* Architectural filigree inlay */}
+    <path
+      d="M60 22C60 22 33 45.5 33 63.5C33 72.5 40 78 48 78C53 78 57 75 60 71C63 75 67 78 72 78C80 78 87 72.5 87 63.5C87 45.5 60 22 60 22Z"
+      stroke="var(--bg-surface)"
+      strokeWidth="1.6"
+      opacity="0.9"
+    />
+    <path
+      d="M60 32L72 57L60 70L48 57Z"
+      stroke="var(--bg-surface)"
       strokeWidth="1.5"
     />
-    <path
-      d="M32 13C25 22.5 18.5 28.2 18.5 35C18.5 39.8 22.2 43.4 26.6 43.4C29 43.4 30.8 42.2 32 40.5C33.2 42.2 35 43.4 37.4 43.4C41.8 43.4 45.5 39.8 45.5 35C45.5 28.2 39 22.5 32 13Z"
-      stroke="var(--ink-primary)"
-      strokeWidth="2.2"
-      strokeLinejoin="round"
+    <line
+      x1="60"
+      y1="22"
+      x2="60"
+      y2="76"
+      stroke="var(--bg-surface)"
+      strokeWidth="1.2"
+      opacity="0.75"
     />
-    <path
-      d="M32 40.5V50.5M26.5 50.5H37.5"
-      stroke="var(--accent-primary)"
-      strokeWidth="2.2"
+    <line
+      x1="39"
+      y1="57"
+      x2="81"
+      y2="57"
+      stroke="var(--bg-surface)"
+      strokeWidth="1.2"
+      opacity="0.75"
+    />
+    <circle cx="60" cy="57" r="3.6" fill="var(--accent-primary)" />
+    {/* Shorter pedestal stem */}
+    <path d="M56 77L52.5 93H67.5L64 77Z" fill="var(--ink-primary)" />
+    <line
+      x1="46"
+      y1="95.5"
+      x2="74"
+      y2="95.5"
+      stroke="var(--ink-primary)"
+      strokeWidth="3.8"
       strokeLinecap="round"
     />
-    <circle cx="32" cy="29.5" r="2.3" fill="var(--accent-primary)" />
   </svg>
 );
 
